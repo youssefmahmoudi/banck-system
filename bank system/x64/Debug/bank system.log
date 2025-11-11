@@ -1,0 +1,84 @@
+﻿  bank system.cpp
+C:\Users\asus\Desktop\projet 2éme année  bank system\clsString.h(42,25): warning C4267: 'return': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'bank%20system.cpp')
+  
+C:\Users\asus\Desktop\projet 2éme année  bank system\clsString.h(47,29): warning C4267: 'return': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'bank%20system.cpp')
+  
+C:\Users\asus\Desktop\projet 2éme année  bank system\clsString.h(59,30): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'bank%20system.cpp')
+  
+C:\Users\asus\Desktop\projet 2éme année  bank system\clsString.h(196,29): warning C4267: 'return': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'bank%20system.cpp')
+  
+C:\Users\asus\Desktop\projet 2éme année  bank system\clsString.h(327,30): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'bank%20system.cpp')
+  
+C:\Users\asus\Desktop\projet 2éme année  bank system\clsString.h(375,22): warning C4267: 'initializing': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'bank%20system.cpp')
+  
+C:\Users\asus\Desktop\projet 2éme année  bank system\clsUtil.h(64,5): warning C4102: 'defualt': unreferenced label
+  (compiling source file 'bank%20system.cpp')
+  
+C:\Users\asus\Desktop\projet 2éme année  bank system\clsUser.h(198,12): warning C4240: nonstandard extension used: access to 'clsUser::stLoginRegisterRecord' now defined to be 'public', previously it was defined to be 'private'
+  (compiling source file 'bank%20system.cpp')
+      C:\Users\asus\Desktop\projet 2éme année  bank system\clsUser.h(26,12):
+      see declaration of 'clsUser::stLoginRegisterRecord'
+  
+C:\Users\asus\Desktop\projet 2éme année  bank system\clsInputValidate.h(113,16): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'bank%20system.cpp')
+  
+C:\Users\asus\Desktop\projet 2éme année  bank system\clsInputValidate.h(117,26): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'bank%20system.cpp')
+  
+C:\Users\asus\Desktop\projet 2éme année  bank system\clsBankClient.h(206,12): warning C4240: nonstandard extension used: access to 'clsBankClient::stTrnsferLogRecord' now defined to be 'public', previously it was defined to be 'private'
+  (compiling source file 'bank%20system.cpp')
+      C:\Users\asus\Desktop\projet 2éme année  bank system\clsBankClient.h(152,12):
+      see declaration of 'clsBankClient::stTrnsferLogRecord'
+  
+C:\Users\asus\Desktop\projet 2éme année  bank system\clsBankClient.h(28,65): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'bank%20system.cpp')
+  
+C:\Users\asus\Desktop\projet 2éme année  bank system\clsBankClient.h(162,39): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'bank%20system.cpp')
+  
+C:\Users\asus\Desktop\projet 2éme année  bank system\clsBankClient.h(163,48): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'bank%20system.cpp')
+  
+C:\Users\asus\Desktop\projet 2éme année  bank system\clsBankClient.h(164,49): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'bank%20system.cpp')
+  
+C:\Users\asus\Desktop\projet 2éme année  bank system\clsBankClient.h(421,28): warning C4244: '+=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'bank%20system.cpp')
+  
+C:\Users\asus\Desktop\projet 2éme année  bank system\clsBankClient.h(434,32): warning C4244: '-=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'bank%20system.cpp')
+  
+C:\Users\asus\Desktop\projet 2éme année  bank system\clsAddNewClientScreen.h(30,66): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'bank%20system.cpp')
+  
+C:\Users\asus\Desktop\projet 2éme année  bank system\clsUpdateClientScreen.h(47,66): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'bank%20system.cpp')
+  
+C:\Users\asus\Desktop\projet 2éme année  bank system\clsTotalBalancesScreen.h(57,82): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+  (compiling source file 'bank%20system.cpp')
+  
+C:\Users\asus\Desktop\projet 2éme année  bank system\clsTransferScreen.h(42,51): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'bank%20system.cpp')
+  
+C:\Users\asus\Desktop\projet 2éme année  bank system\clsTransferScreen.h(47,53): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'bank%20system.cpp')
+  
+C:\Users\asus\Desktop\projet 2éme année  bank system\clsCurrency.h(27,17): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'bank%20system.cpp')
+  
+C:\Users\asus\Desktop\projet 2éme année  bank system\clsUpdateCurrencyRateScreen.h(17,52): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'bank%20system.cpp')
+  
+C:\Users\asus\Desktop\projet 2éme année  bank system\clsCurrencyCalculatorScreen.h(17,51): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'bank%20system.cpp')
+  
+C:\Users\asus\Desktop\projet 2éme année  bank system\clsBankClient.h(376,1): warning C4715: 'clsBankClient::Save': not all control paths return a value
+C:\Users\asus\Desktop\projet 2éme année  bank system\clsBankClient.h(438,1): warning C4715: 'clsBankClient::Withdraw': not all control paths return a value
+C:\Users\asus\Desktop\projet 2éme année  bank system\clsUser.h(360,1): warning C4715: 'clsUser::Save': not all control paths return a value
+  bank system.vcxproj -> C:\Users\asus\Desktop\projet 2éme année  bank system\x64\Debug\bank system.exe
